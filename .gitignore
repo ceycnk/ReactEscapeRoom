@@ -1,0 +1,50 @@
+# =============================================
+# HASSAS DOSYALAR - ASLA GITHUB'A GİTMEMELİ
+# =============================================
+
+# Environment Variables (şifreler, API anahtarları)
+.env
+.env.local
+.env.*.local
+.env.production
+.env.staging
+
+# =============================================
+# NODE.JS
+# =============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+# =============================================
+# BUILD ÇIKTILARI
+# =============================================
+dist/
+dist-ssr/
+build/
+
+# =============================================
+# EDİTÖR DOSYALARI
+# =============================================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+Thumbs.db
+
+# =============================================
+# GEÇİCİ DOSYALAR
+# =============================================
+*.tmp
+*.temp
+*.cache
+.cache/

@@ -1,0 +1,59 @@
+// Cyberpunk & Dark Neon Game Palette
+$bg-primary: #080b11;     // Derin uzay siyahı
+$bg-secondary: #0f1524;   // Koyu lacivert/gri panel arka planı
+$bg-tertiary: #172036;    // Açık panel arka planı
+$bg-glass: rgba(15, 21, 36, 0.6);
+
+$color-text: #e2e8f0;      // Ana yazı rengi (kırık beyaz)
+$color-muted: #8892b0;     // Sönük yazı rengi (gri/mavi)
+
+// Neon Vurgu Renkleri
+$cyan-neon: #00f0ff;       // Neon Mavi
+$purple-neon: #bd00ff;     // Neon Mor
+$pink-neon: #ff007f;       // Neon Pembe
+$green-neon: #39ff14;      // Başarılı (Yeşil)
+$orange-neon: #ff5f00;     // Hata / Uyarı (Turuncu/Kırmızı)
+
+$border-glass: rgba(0, 240, 255, 0.15);
+$border-neon: rgba(189, 0, 255, 0.3);
+
+// Fontlar
+$font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+$font-mono: 'Fira Code', 'Courier New', Courier, monospace;
+
+// Gölgeler & Neon Glowlar
+$shadow-glow-cyan: 0 0 10px rgba(0, 240, 255, 0.3), 0 0 20px rgba(0, 240, 255, 0.1);
+$shadow-glow-purple: 0 0 10px rgba(189, 0, 255, 0.3), 0 0 20px rgba(189, 0, 255, 0.1);
+$shadow-glow-green: 0 0 10px rgba(57, 255, 20, 0.3);
+$shadow-glow-orange: 0 0 10px rgba(255, 95, 0, 0.3);
+
+// Mixinler
+@mixin glass-panel {
+  background: $bg-glass;
+  backdrop-filter: blur(12px);
+  border: 1px solid $border-glass;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@mixin neon-border($color: $cyan-neon) {
+  border: 1px solid rgba($color, 0.4);
+  box-shadow: inset 0 0 10px rgba($color, 0.15), 0 0 15px rgba($color, 0.2);
+}
+
+@mixin custom-scroll {
+  &::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  &::-webkit-scrollbar-track {
+    background: $bg-primary;
+  }
+  &::-webkit-scrollbar-thumb {
+    background: $bg-tertiary;
+    border-radius: 3px;
+    &:hover {
+      background: $cyan-neon;
+    }
+  }
+}

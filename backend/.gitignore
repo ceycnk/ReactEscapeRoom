@@ -1,0 +1,11 @@
+# Backend'e özel hassas dosyalar
+.env
+.env.local
+.env.*.local
+
+# Node modules
+node_modules/
+
+# Loglar
+*.log
+logs/
